@@ -43,8 +43,39 @@ To Log a message include the class in your project and make sure it is in the na
 
 You can easily add logging type if the ones included are not enough
 
-## Example
+**Example:**
 
 `ActivityLog.Info("MAIN FORM", "Application Starting");`
 
 `ActivityLog.Error("MAIN FORM", "There was an error : " + ex.Message);`
+
+
+## How To Clean Up Old Log Files
+
+`ActivityLog.DeleteOldLogs(x)` removes the log files older than 'x' days
+
+
+## What Are The Other Parameters?
+
+`_retryAttempts` is the number retries in case the file is in use
+
+`_retryDelay` is the number of milliseconds to wait before retry
+
+
+## Example Of A Log File
+
+![Log File Example](https://github.com/DreamingLambos/SimpleLogToFile/blob/master/SimpleLogToFile/Image/2019-01-12%2011_05_55.png)
+
+
+## Follow Us
+
+[Web](https://dreaminglambos.com)
+
+[Reddit](https://dreaminglambos.com/dreaminglambos-reddit)
+
+[TradingView](https://dreaminglambos.com/dreaminglambos-tradingview)
+
+[Twitter](https://dreaminglambos.com/dreaminglambos-twitter)
+
+[YouTube](https://dreaminglambos.com/dreaminglambos-youtube)
+
